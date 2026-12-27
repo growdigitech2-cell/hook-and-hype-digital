@@ -1,6 +1,6 @@
 # Hook & Hype Digital
 
-Official website for **Hook & Hype Digital** — a social media growth agency founded by **Tanisha & Dilpreet**.
+Official website for **Hook & Hype Digital** — a social media growth agency founded and owned by **Dilpreet**.
 
 ## Quick Customization
 
